@@ -1,0 +1,14 @@
+C:\Users\BTSTAJYER\Desktop\dikucgen\dikkenar\dikkenar\obj\Debug\net10.0\dikkenar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BTSTAJYER\Desktop\dikucgen\dikkenar\dikkenar\obj\Debug\net10.0\dikkenar.AssemblyInfoInputs.cache
+C:\Users\BTSTAJYER\Desktop\dikucgen\dikkenar\dikkenar\obj\Debug\net10.0\dikkenar.AssemblyInfo.cs
+C:\Users\BTSTAJYER\Desktop\dikucgen\dikkenar\dikkenar\obj\Debug\net10.0\dikkenar.csproj.CoreCompileInputs.cache
+C:\Users\BTSTAJYER\Desktop\dikucgen\dikkenar\dikkenar\bin\Debug\net10.0\dikkenar.exe
+C:\Users\BTSTAJYER\Desktop\dikucgen\dikkenar\dikkenar\bin\Debug\net10.0\dikkenar.deps.json
+C:\Users\BTSTAJYER\Desktop\dikucgen\dikkenar\dikkenar\bin\Debug\net10.0\dikkenar.runtimeconfig.json
+C:\Users\BTSTAJYER\Desktop\dikucgen\dikkenar\dikkenar\bin\Debug\net10.0\dikkenar.dll
+C:\Users\BTSTAJYER\Desktop\dikucgen\dikkenar\dikkenar\bin\Debug\net10.0\dikkenar.pdb
+C:\Users\BTSTAJYER\Desktop\dikucgen\dikkenar\dikkenar\obj\Debug\net10.0\dikkenar.dll
+C:\Users\BTSTAJYER\Desktop\dikucgen\dikkenar\dikkenar\obj\Debug\net10.0\refint\dikkenar.dll
+C:\Users\BTSTAJYER\Desktop\dikucgen\dikkenar\dikkenar\obj\Debug\net10.0\dikkenar.pdb
+C:\Users\BTSTAJYER\Desktop\dikucgen\dikkenar\dikkenar\obj\Debug\net10.0\dikkenar.genruntimeconfig.cache
+C:\Users\BTSTAJYER\Desktop\dikucgen\dikkenar\dikkenar\obj\Debug\net10.0\ref\dikkenar.dll
